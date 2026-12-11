@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "study-guide"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = ["langgraph", "langchain-core", "langchain-ollama"]
+
+[project.scripts]
+study-guide = "study_guide.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

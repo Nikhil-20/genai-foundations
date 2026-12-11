@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+.env.*
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Generated Chroma vector store (rebuilt from docs)
+agentic-rag/src/db/
